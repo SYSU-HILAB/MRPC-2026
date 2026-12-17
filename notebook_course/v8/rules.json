@@ -1,0 +1,81 @@
+{
+  "version": "mrpc-v8.4",
+  "stage_maps": {
+    "02": [
+      "M0"
+    ],
+    "03": [
+      "M0"
+    ],
+    "04": [
+      "M1",
+      "M2",
+      "M3",
+      "M4",
+      "M5"
+    ]
+  },
+  "stage_profiles": {
+    "02": "baseline",
+    "03": "challenge",
+    "04": "challenge"
+  },
+  "required_stages": [
+    "01",
+    "02",
+    "03"
+  ],
+  "optional_stages": [
+    "04"
+  ],
+  "chapter02_motion_bounds": {
+    "maximum_velocity_mps": 3.0,
+    "maximum_acceleration_mps2": 2.0
+  },
+  "planning_parameters": {
+    "max_velocity": {
+      "default": 3,
+      "minimum": 0,
+      "maximum": null,
+      "unit": "m/s",
+      "exclusive_minimum": true,
+      "boundary_reason": "正有限规划目标；无统一评分上限。第2章基础运动约束独立计分，其他轨迹格式、安全与预算要求不变。"
+    },
+    "max_acceleration": {
+      "default": 2,
+      "minimum": 0,
+      "maximum": null,
+      "unit": "m/s²",
+      "exclusive_minimum": true,
+      "boundary_reason": "正有限规划目标；无统一评分上限。第2章基础运动约束独立计分，其他轨迹格式、安全与预算要求不变。"
+    },
+    "max_jerk": {
+      "default": 6,
+      "minimum": 0,
+      "maximum": null,
+      "unit": "m/s³",
+      "exclusive_minimum": true,
+      "boundary_reason": "正有限规划目标；无额外界面硬上限，实际轨迹仍须满足公开时长和安全约束"
+    },
+    "time_scale": {
+      "default": 1,
+      "minimum": 0,
+      "maximum": null,
+      "unit": "1",
+      "exclusive_minimum": true,
+      "boundary_reason": "正有限规划目标；无额外界面硬上限，实际轨迹仍须满足公开时长和安全约束"
+    }
+  },
+  "simulation_rate_hz": 2000,
+  "control_update_rate_hz": 100,
+  "arrival_radius_m": 0.3,
+  "arrival_speed_mps": 0.3,
+  "arrival_dwell_s": 2.0,
+  "body_radius_m": 0.322,
+  "flight_safety_margin_m": 0.05,
+  "planning_clearance_m": 0.4,
+  "truth_rate_hz": 100,
+  "terminal_observation_s": 5.0,
+  "maximum_submission_bytes": 4194304,
+  "control_interface": "mrpc-controller-2: force_world N (3), orientation_xyzw (4), moment_body N m (3)"
+}

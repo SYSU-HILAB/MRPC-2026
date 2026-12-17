@@ -1,0 +1,39 @@
+{
+  "control2": {
+    "source": "移动机器人规划与控制——控制2 无人机系统建模与分析.pdf",
+    "source_sha256": "6efdf2ace593716fd17fbaf81361b2e20ee3259fc9499fd0ec1bd0ab47245a6c",
+    "original_pdf_pages": [
+      18,
+      21,
+      22,
+      24,
+      32,
+      38,
+      44,
+      45,
+      51,
+      67,
+      69,
+      70
+    ],
+    "excerpt_sha256": "02a7cc1381882d0a0fc5c4e5274bc023de1fed0405fe3222124d58efa24ce977"
+  },
+  "control3": {
+    "source": "移动机器人规划与控制——控制3 控制器框架解读、系统辨识与自动调参.pdf",
+    "source_sha256": "5a576ec8c8d5540e028a2530756f1d799ca6d06c7b869a12c91cc3aa298f0139",
+    "original_pdf_pages": [
+      2,
+      4,
+      12,
+      14,
+      48,
+      66,
+      78,
+      96,
+      89,
+      97,
+      101
+    ],
+    "excerpt_sha256": "070df2f2878b27df3354fb1e9960a79f116d9222f8fe1743de4de27df0d2ba1e"
+  }
+}

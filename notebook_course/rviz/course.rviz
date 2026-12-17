@@ -1,0 +1,97 @@
+Panels:
+  - Class: rviz/Displays
+    Name: Displays
+Visualization Manager:
+  Class: ""
+  Global Options:
+    Background Color: 245; 245; 245
+    Fixed Frame: world
+    Frame Rate: 30
+  Displays:
+    - Class: rviz/Grid
+      Name: Grid (1 m)
+      Enabled: true
+      Cell Size: 1
+      Plane Cell Count: 20
+      Color: 180; 180; 180
+      Alpha: 0.4
+    - Class: rviz/PointCloud2
+      Name: Obstacles
+      Enabled: true
+      Topic: /random_complex/global_map
+      Queue Size: 2
+      Style: Flat Squares
+      Size (m): 0.09
+      Color Transformer: FlatColor
+      Color: 105; 115; 125
+      Alpha: 0.35
+    - Class: rviz/MarkerArray
+      Name: Start and Goal
+      Enabled: true
+      Marker Topic: /random_complex/endpoints
+    - Class: rviz/Path
+      Name: Student A-star path (green)
+      Enabled: true
+      Topic: /trajectory_generator_node/astar_path
+      Line Style: Billboards
+      Line Width: 0.05
+      Color: 20; 160; 70
+      Alpha: 1
+      Buffer Length: 1
+    - Class: rviz/Path
+      Name: Waypoints (orange)
+      Enabled: true
+      Topic: /trajectory_generator_node/waypoint_path
+      Line Style: Billboards
+      Line Width: 0.03
+      Color: 230; 145; 20
+      Alpha: 1
+      Buffer Length: 1
+      Pose Style: Axes
+      Pose Length: 0.15
+      Pose Radius: 0.02
+    - Class: rviz/Marker
+      Name: Accepted polynomial (blue)
+      Enabled: true
+      Marker Topic: /trajectory_generator_node/vis_trajectory
+    - Class: rviz/Marker
+      Name: Candidate before safety check
+      Enabled: false
+      Marker Topic: /trajectory_generator_node/vis_trajectory_before
+    - Class: rviz/Path
+      Name: Actual flight (purple)
+      Enabled: true
+      Topic: /odom_visualization/path
+      Line Style: Billboards
+      Line Width: 0.06
+      Color: 180; 30; 180
+      Alpha: 1
+      Buffer Length: 1
+    - Class: rviz/Marker
+      Name: Quadrotor
+      Enabled: true
+      Marker Topic: /odom_visualization/robot
+    - Class: rviz/Pose
+      Name: Reference pose
+      Enabled: true
+      Topic: /traj_server/desired_position
+      Shape: Axes
+      Axes Length: 0.45
+      Axes Radius: 0.03
+  Tools:
+    - Class: rviz/Interact
+    - Class: rviz/MoveCamera
+    - Class: rviz/Select
+    - Class: rviz/SetGoal
+      Topic: /goal
+  Views:
+    Current:
+      Class: rviz/Orbit
+      Distance: 12
+      Focal Point: {X: 0, Y: 0, Z: 1.5}
+      Pitch: 0.9
+      Yaw: 4.7
+      Target Frame: world
+Window Geometry:
+  Width: 1400
+  Height: 900

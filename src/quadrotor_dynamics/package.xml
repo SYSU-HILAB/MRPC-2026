@@ -1,0 +1,12 @@
+<package>
+  <version>0.0.0</version>
+  <name>quadrotor_dynamics</name>
+  <description>Quadrotor dynamics library</description>
+  <maintainer email="todo@todo.todo">Kartik Mohta</maintainer>
+  <license>BSD</license>
+
+  <buildtool_depend>catkin</buildtool_depend>
+
+  <build_depend>eigen</build_depend>
+  <build_depend>boost</build_depend>
+</package>

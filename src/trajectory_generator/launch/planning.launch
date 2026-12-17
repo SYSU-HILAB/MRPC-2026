@@ -1,0 +1,29 @@
+<launch>
+  <!-- Static planning input, not a flight simulator. Uses the real C++ planner. -->
+  <arg name="fixed_map"/>
+  <arg name="use_sim_time" default="false"/>
+  <param name="/use_sim_time" value="$(arg use_sim_time)"/>
+  <node pkg="tf" type="static_transform_publisher" name="planning_world" args="0 0 0 0 0 0 world course_map 100"/>
+  <arg name="stage" default="path"/>
+  <arg name="path_file" default=""/>
+  <arg name="max_velocity" default="3.0"/><arg name="max_acceleration" default="2.0"/>
+  <arg name="max_jerk" default="6.0"/><arg name="time_scale" default="1.0"/>
+  <arg name="size_x" default="16"/><arg name="size_y" default="12"/><arg name="size_z" default="5"/>
+  <node pkg="map_generator" name="random_complex" type="fixed_course_map.py" required="true" output="screen">
+    <param name="map_file" value="$(arg fixed_map)"/>
+  </node>
+  <node pkg="trajectory_generator" type="trajectory_generator_node" name="trajectory_generator_node" required="true" output="screen">
+    <remap from="~waypoints" to="/waypoint_generator/waypoints"/>
+    <remap from="~local_pointcloud" to="/random_complex/global_map"/>
+    <remap from="~odom" to="/visual_slam/odom"/>
+    <param name="planning/stage" value="$(arg stage)"/>
+    <param name="planning/path_file" value="$(arg path_file)"/>
+    <param name="planning/vel" value="$(arg max_velocity)"/><param name="planning/acc" value="$(arg max_acceleration)"/>
+    <param name="planning/jerk" value="$(arg max_jerk)"/><param name="planning/time_scale" value="$(arg time_scale)"/>
+    <param name="planning/dev_order" value="3"/><param name="planning/min_order" value="3"/>
+    <param name="map/resolution" value="0.2"/>
+    <param name="map/x_size" value="$(arg size_x)"/><param name="map/y_size" value="$(arg size_y)"/><param name="map/z_size" value="$(arg size_z)"/>
+    <param name="path/resolution" value="0.2"/>
+    <param name="vis/vis_traj_width" value="0.05"/>
+  </node>
+</launch>

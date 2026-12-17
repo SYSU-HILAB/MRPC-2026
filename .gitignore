@@ -1,0 +1,9 @@
+__pycache__/
+.ipynb_checkpoints/
+build/
+devel/
+notebook_course/v8/submission/
+/notebook_course/v8/answers.json
+/notebook_course/v8/parameters.json
+/notebook_course/v8/planning.json
+/notebook_course/v8/trajectories/

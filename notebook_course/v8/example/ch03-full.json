@@ -1,0 +1,38 @@
+{
+  "default_fixed": {
+    "profile": "challenge",
+    "metrics": {
+      "attitude_rmse_rad": 0.007485005602820133,
+      "position_rmse_m": 0.027032698290543875,
+      "time_s": 25.839999999973475,
+      "velocity_rmse_mps": 0.03704891711530159
+    }
+  },
+  "optimized_fixed": {
+    "profile": "challenge",
+    "metrics": {
+      "attitude_rmse_rad": 0.0024177852333674464,
+      "position_rmse_m": 0.003573547878809003,
+      "time_s": 25.839999999973475,
+      "velocity_rmse_mps": 0.0058136835345798
+    }
+  },
+  "default_fast": {
+    "profile": "challenge",
+    "metrics": {
+      "attitude_rmse_rad": 0.25422724114181,
+      "position_rmse_m": 0.4817847518031227,
+      "time_s": 9.880000000006694,
+      "velocity_rmse_mps": 1.0446173696416943
+    }
+  },
+  "optimized_fast": {
+    "profile": "challenge",
+    "metrics": {
+      "attitude_rmse_rad": 0.0689396344070492,
+      "position_rmse_m": 0.0510083365433735,
+      "time_s": 7.330000000003578,
+      "velocity_rmse_mps": 0.13366506976505213
+    }
+  }
+}

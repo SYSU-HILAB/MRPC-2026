@@ -1,0 +1,8 @@
+# Conservative, runnable starting point for the heavier 2026 model.
+# Position/velocity gains remain student-tunable. These are not grading weights.
+acceleration_feedback_scale: 0.0
+gains:
+  pos: {x: 2.0, y: 2.0, z: 4.0}
+  vel: {x: 4.0, y: 4.0, z: 4.5}
+  rot: {x: 0.12, y: 0.1307317073, z: 0.2185365854}
+  ang: {x: 0.045, y: 0.0490243902, z: 0.0819512195}
